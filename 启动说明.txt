@@ -1,0 +1,7 @@
+CM6 / CyanogenMod 6.1.2 / Android 2.2.1
+=====================================
+Windows：双击 run.bat
+Linux/macOS：bash scripts/run.sh
+
+必须使用 ARMv5 模式（-cpu arm926），换 cortex-a8 内核会停在解压后不动。
+首次启动约 60-90 秒，黑屏属正常，等桌面出现即可。
